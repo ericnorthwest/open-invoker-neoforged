@@ -1,0 +1,11 @@
+{
+  "pack": {
+    "description": {
+      "text": "${mod_id} resources"
+    },
+    "pack_format": 34,
+    "neoforge_requirements": [
+      {"sid": "neoforge", "version": "[21.1.0,)"}
+    ]
+  }
+}

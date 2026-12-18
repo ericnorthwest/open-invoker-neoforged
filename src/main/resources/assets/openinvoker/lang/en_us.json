@@ -1,0 +1,14 @@
+{
+  "item.openinvoker.essence": "Invoker Essence",
+  "item.openinvoker.scythe_of_vyse": "Scythe of Vyse",
+  "item.openinvoker.refresher_orb": "Refresher Orb",
+  "effect.openinvoker.hex": "Hex",
+  "key.categories.openinvoker": "Invoker",
+  "key.openinvoker.quas": "Quas",
+  "key.openinvoker.wex": "Wex",
+  "key.openinvoker.exort": "Exort",
+  "key.openinvoker.invoke": "Invoke",
+  "key.openinvoker.first": "Cast first spell",
+  "key.openinvoker.second": "Cast second spell",
+  "death.attack.invoker.arcane": "%1$s was killed by %2$s"
+}
